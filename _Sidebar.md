@@ -1,4 +1,4 @@
 ## 快捷键
-### IDEA
-### git
-### linux
+* IDEA
+* git
+* linux
