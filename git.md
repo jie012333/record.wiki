@@ -191,3 +191,17 @@ git pull
 git push origin master
 ```
 
+
+
+### 常见问题
+
+1、git提交被拒绝，提示（non-fast-forward）
+
+解决方法：
+
+```
+git fetch origin [远程分支名]   --获取远程分支的修改
+git merge origin [远程分支名]   --合并远程分支
+git pull origin  [远程分支名]   --更新本地分支
+```
+
