@@ -4,4 +4,4 @@
 * [linux](https://github.com/jie012333/record/wiki/linux)
 
 ## 插件
-* [IDEA常用插件]()
+* [IDEA常用插件](https://github.com/jie012333/record/wiki/IdeaPlug-in)
